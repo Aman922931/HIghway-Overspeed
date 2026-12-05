@@ -1,0 +1,23 @@
+START HERE
+==========
+
+LAPTOP
+------
+1. Open this folder in VS Code.
+2. Terminal -> New Terminal
+3. python -m venv .venv
+4. .venv\Scripts\activate
+5. pip install -r requirements.txt
+6. python run.py
+7. Open http://127.0.0.1:5000
+
+REAL SMS
+--------
+Use the phone gateway in android_gateway/README.md.
+The laptop and Android phone should be on the same Wi-Fi.
+The phone uses its SIM to send a normal SMS.
+
+NO HIGHWAY VIDEO YET?
+---------------------
+Use Test Overspeed Popup for the challan/notification workflow.
+Use Start Laptop Camera for the real ML path.
